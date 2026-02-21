@@ -1,0 +1,22 @@
+{
+  "name": "api-moviles-app-tiempo-real",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "tsc && npm dist/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Poltergeis/Api-moviles-App-Tiempo-Real.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Poltergeis/Api-moviles-App-Tiempo-Real/issues"
+  },
+  "homepage": "https://github.com/Poltergeis/Api-moviles-App-Tiempo-Real#readme"
+}
