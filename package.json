@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "tsc && npm dist/app.js"
+    "start": "node app.js"
   },
   "repository": {
     "type": "git",
@@ -14,9 +14,20 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/Poltergeis/Api-moviles-App-Tiempo-Real/issues"
   },
-  "homepage": "https://github.com/Poltergeis/Api-moviles-App-Tiempo-Real#readme"
+  "homepage": "https://github.com/Poltergeis/Api-moviles-App-Tiempo-Real#readme",
+  "dependencies": {
+    "signale": "^1.4.0",
+    "uuid": "^13.0.0",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "@types/signale": "^1.4.7",
+    "@types/uuid": "^10.0.0",
+    "@types/ws": "^8.18.1"
+  }
 }
